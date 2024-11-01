@@ -1,0 +1,1 @@
+![pyiscool-image](https://raw.githubusercontent.com/FeliBog/felibog_images/refs/heads/main/pyiscool-main.png)
