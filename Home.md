@@ -3,4 +3,5 @@
 ## About py-is-cool
 py-is-cool is a project that contains a lot of scripts in the Python programming language.
 ## Pages
-* Home
+* [Home](https://github.com/FeliBog/py-is-cool/wiki)
+* [Telegram Bots](https://github.com/FeliBog/py-is-cool/wiki/Telegram-Bots)
