@@ -3,3 +3,4 @@
 ## About py-is-cool
 py-is-cool is a project that contains a lot of scripts in the Python programming language.
 ## Pages
+* Home
